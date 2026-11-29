@@ -17,7 +17,7 @@ This project presents an interactive Excel sales dashboard (`DASHBOARD` sheet) a
 - **Profit Margin %** = `(Total Profit / Total Sales) * 100` (calculated as `0` if `Total Sales` is `0`).
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Screenshot%202026-11-29%20164619.png)
 
 ## 6. Key findings & recommendations
 ### Key Findings
@@ -29,4 +29,4 @@ This project presents an interactive Excel sales dashboard (`DASHBOARD` sheet) a
 1. Prioritize inventory and promotions on top-performing categories and higher-value orders while monitoring lower-ticket items.
 2. Compare `Prime` and `Normal` customer buying behavior on the `DASHBOARD` sheet to plan targeted offers and retention campaigns.
 3. Keep key analytical columns clearly organized for slicer-driven reporting and review high-variance records across the full 200-row table.
-4.
+
