@@ -17,7 +17,7 @@ This project presents an interactive Excel sales dashboard (`DASHBOARD` sheet) a
 - **Profit Margin %** = `(Total Profit / Total Sales) * 100` (calculated as `0` if `Total Sales` is `0`).
 
 ## 5. Dashboard preview
-![Dashboard](https://raw.githubusercontent.com/MasrathAI-HYD/amazon-india-sales-dashboard/main/screenshots/dashboard.png)
+https://github.com/MasrathAI-HYD/amazon-india-sales-dashboard/commit/108c7766434803fe61e66ebc3b4891f8221b426e#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R20
 
 ## 6. Key findings & recommendations
 ### Key Findings
