@@ -16,8 +16,8 @@ This project presents an interactive Excel sales dashboard (`DASHBOARD` sheet) a
 - **Total Profit** = Sum of `Profit` across the selected orders/filters.
 - **Profit Margin %** = `(Total Profit / Total Sales) * 100` (calculated as `0` if `Total Sales` is `0`).
 
-## 5. Dashboard preview
-![Dashboard](screenshots/Screenshot%202026-11-29%20164619.png)
+## 5. dashboard.png
+![Dashboard](dashboard.png)
 
 ## 6. Key findings & recommendations
 ### Key Findings
