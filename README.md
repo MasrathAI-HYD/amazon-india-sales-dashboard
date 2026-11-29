@@ -17,7 +17,7 @@ This project presents an interactive Excel sales dashboard (`DASHBOARD` sheet) a
 - **Profit Margin %** = `(Total Profit / Total Sales) * 100` (calculated as `0` if `Total Sales` is `0`).
 
 ## 5. Dashboard preview
-!![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshorts/dashboard.png)
 ## 6. Key findings & recommendations
 ### Key Findings
 1. Revenue and profit span multiple product categories (`Home`, `Books`, `Electronics`, `Beauty`, `Fashion`) and customer segments (`Prime` and `Normal`) across 200 rows from `10-01-2026` to `01-06-2026`.
